@@ -53,7 +53,7 @@
    | **Orkaup** | 🟡 Alpha · launching soon | [alpha.orkaup.com](https://alpha.orkaup.com) | Training, nutrition, goals and gamification platform for students, trainers and gyms. |
    | **Finanças** | 🟡 Alpha | [financas-alpha.murilofelipe.com](https://financas-alpha.murilofelipe.com) | Personal finance and investment portfolio (BR/US stocks, fixed income, REITs). |
 
-   Behind them: OIDC single sign-on (**Heimdall**), **Kafka** events, layered BI (**Rodata**), Rust gamification (**Evolvia**), a local AI assistant on Ollama (**Chat LLM**) and a transactional email service with failover, all with LGPD data deletion. More at [murilofelipe.com](https://murilofelipe.com).
+   Behind them: OIDC single sign-on (**Heimdall**), **Kafka** events, layered BI (**Rodata**), Rust gamification (**Evolvia**), a local AI assistant on Ollama (**Chat LLM**), image-to-text OCR (**OCR Service**, in alpha) and a transactional email service with failover, all with LGPD data deletion. More at [murilofelipe.com](https://murilofelipe.com).
 
    ---
 
