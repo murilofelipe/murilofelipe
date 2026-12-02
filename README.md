@@ -53,7 +53,7 @@
    | **Orkaup** | 🟡 Alpha · lançamento em breve | [alpha.orkaup.com](https://alpha.orkaup.com) | Plataforma de treinos, nutrição, metas e gamificação para alunos, professores e academias. |
    | **Finanças** | 🟡 Alpha | [financas-alpha.murilofelipe.com](https://financas-alpha.murilofelipe.com) | Finanças pessoais e carteira de investimentos (ações BR/EUA, renda fixa, FIIs). |
 
-   Por trás deles: login único OIDC (**Heimdall**), eventos com **Kafka**, BI em camadas (**Rodata**), gamificação em Rust (**Evolvia**), assistente de IA local com Ollama (**Chat LLM**) e serviço de e-mail transacional com *failover*, tudo com exclusão de dados por LGPD. Detalhes em [murilofelipe.com](https://murilofelipe.com).
+   Por trás deles: login único OIDC (**Heimdall**), eventos com **Kafka**, BI em camadas (**Rodata**), gamificação em Rust (**Evolvia**), assistente de IA local com Ollama (**Chat LLM**), leitura de imagens por OCR (**OCR Service**, em alpha) e serviço de e-mail transacional com *failover*, tudo com exclusão de dados por LGPD. Detalhes em [murilofelipe.com](https://murilofelipe.com).
 
    ---
 
