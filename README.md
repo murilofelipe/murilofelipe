@@ -50,7 +50,7 @@
    | Produto | Status | Link | O que é |
    |---|---|---|---|
    | **Sition** | 🟢 Produção | [sition.tech](https://sition.tech) | SaaS de gestão rural (por convite): propriedades, animais, cultivos, financeiro e equipe, com app Android offline-first. |
-   | **Orkaup** | 🟡 Alpha · lançamento em breve | [alpha.orkaup.com](https://alpha.orkaup.com) | Plataforma de treinos, nutrição, metas e gamificação para alunos, professores e academias. |
+   | **Orkaup** | 🟡 Alpha · lançamento em breve | [alpha.orkaup.com](https://alpha.orkaup.com) | Plataforma de treinos, nutrição, metas e gamificação para alunos, professores e academias, com gestão de alunos e cobrança para a academia. |
    | **Finanças** | 🟡 Alpha | [financas-alpha.murilofelipe.com](https://financas-alpha.murilofelipe.com) | Finanças pessoais e carteira de investimentos (ações BR/EUA, renda fixa, FIIs). |
 
    Por trás deles: login único OIDC com passkeys (**Heimdall**), eventos com **Kafka**, BI em camadas (**Rodata**), gamificação em Rust (**Evolvia**), assistente de IA local com Ollama (**Chat LLM**), leitura de imagens por OCR (**OCR Service**) e serviço de e-mail transacional com *failover*, tudo com exclusão de dados por LGPD. Detalhes em [murilofelipe.com](https://murilofelipe.com).
@@ -82,6 +82,9 @@
    
    * **[Dittogen](https://github.com/murilofelipe/dittogen)** <br>
       Motor open source de naming para gerar e avaliar nomes de marcas, com pontuação fonética, análise de unicidade e checagem de domínios e redes sociais.
+   
+   * **[Rubrica Service](https://github.com/murilofelipe/rubrica-service)** (em desenvolvimento) <br>
+      Microsserviço em Python (FastAPI) de assinatura eletrônica avançada por evidências: código por e-mail, página de evidências no PDF e histórico encadeado. Licença MIT.
    
    * **[Avatar Corporal](https://github.com/murilofelipe/avatar-corporal)** <br>
       Pacote TypeScript que resolve a imagem de composição corporal a partir do % de gordura e da região dominante.
