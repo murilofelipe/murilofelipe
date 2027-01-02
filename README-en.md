@@ -53,7 +53,7 @@
    | **Orkaup** | 🟡 Alpha · launching soon | [alpha.orkaup.com](https://alpha.orkaup.com) | Training, nutrition, goals and gamification platform for students, trainers and gyms, with member management and billing for the gym. |
    | **Finanças** | 🟡 Alpha | [financas-alpha.murilofelipe.com](https://financas-alpha.murilofelipe.com) | Personal finance and investment portfolio (BR/US stocks, fixed income, REITs). |
 
-   Behind them: OIDC single sign-on with passkeys (**Heimdall**), **Kafka** events, layered BI (**Rodata**), Rust gamification (**Evolvia**), a local AI assistant on Ollama (**Chat LLM**), image-to-text OCR (**OCR Service**) and a transactional email service with failover, all with LGPD data deletion. More at [murilofelipe.com](https://murilofelipe.com).
+   Behind them: OIDC single sign-on with passkeys (**Heimdall**), **Kafka** events, layered BI (**Rodata**), Rust gamification (**Evolvia**), a local AI assistant on Ollama (**Chat LLM**), image-to-text OCR (**OCR Service**), electronic document signing (**Rubrica**, in alpha) and a transactional email service with failover, all with LGPD data deletion. More at [murilofelipe.com](https://murilofelipe.com).
 
    ---
 
@@ -83,7 +83,7 @@
    * **[Dittogen](https://github.com/murilofelipe/dittogen)** <br>
       Open source naming engine that generates and scores brand names, with phonetic scoring, uniqueness analysis and domain/social-handle availability checks.
    
-   * **[Rubrica Service](https://github.com/murilofelipe/rubrica-service)** (in development) <br>
+   * **[Rubrica Service](https://github.com/murilofelipe/rubrica-service)** (in alpha) <br>
       Python (FastAPI) microservice for evidence-based advanced electronic signatures: email codes, an evidence page appended to the PDF and a chained history. MIT licensed.
    
    * **[Avatar Corporal](https://github.com/murilofelipe/avatar-corporal)** <br>
